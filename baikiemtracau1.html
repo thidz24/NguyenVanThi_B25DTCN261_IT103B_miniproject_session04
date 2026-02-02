@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numberInt = parseInt(prompt("Mời bạn nhập nguyên n bất kì:"));
+        if(numberInt % 2 === 0) {
+            alert("Số " + numberInt + " là số chẵn.");
+        } else {
+            alert("Số " + numberInt + " là số lẻ.");
+        }
+        if(numberInt > 0) {
+            alert("Số " + numberInt + " là số dương.");
+        } else if (numberInt < 0) {
+            alert("Số " + numberInt + " là số âm.");
+        } else {
+            alert("Số bạn vừa nhập là số 0.");
+        } 
+        if(numberInt > 0) {
+            for(let i=1;i<=numberInt;i++) {
+                alert("dãy số từ 1 đến" + numberInt + " là: " + i);
+            }
+        } else {
+            alert("Giá trị n không hợp lệ để tạo dãy số");
+        }
+    </script>
+</body>
+</html>
